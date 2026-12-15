@@ -1,5 +1,11 @@
 # T3 Code
 
+## Trellis 项目约定
+
+使用简体中文沟通、编写计划、审查意见和验收报告。开始开发或恢复任务时先读 [.trellis/workflow.md](.trellis/workflow.md)。先制定计划，由未参与制定的独立审查者评审通过，再尽量并行执行。集成后由未参与实现的独立审查者只读审查，最后逐项验收并报告证据。即使未启用钩子也执行此流程。
+
+每次拟写 Git 提交信息前必须读取并遵循 [git-commit-format](.agents/skills/git-commit-format/SKILL.md)，使用 Emoji、中文类别和中文标题。此约定优先于下文的英文提交示例。
+
 T3 Code is a minimal GUI for coding agents. A Node WebSocket server wraps provider CLIs and agents (Codex, Claude Code, Cursor, Grok, OpenCode, Antigravity, Kiro, Pi, Muse Code, fx) and serves web, desktop, and mobile clients.
 
 You can think of T3 Code as an open source "bring-your-own-subscription" alternative to apps like Claude Desktop, Codex App, Cursor Glass and Conductor.
